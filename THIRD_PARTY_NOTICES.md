@@ -21,6 +21,8 @@ own license; copies of the license texts ship inside the installers (in each pac
 | [React Native](https://reactnative.dev) | MIT |
 | react-native-gesture-handler, react-native-reanimated, react-native-screens, react-native-svg, react-native-safe-area-context | MIT |
 | [react-native-pdf-thumbnail](https://github.com/songsterq/react-native-pdf-thumbnail) | MIT |
+| [Liberation Fonts](https://github.com/liberationfonts/liberation-fonts) 2.1.5 (Sans, Serif, Mono) | SIL Open Font License 1.1 |
+| [@cantoo/fontkit](https://github.com/cantoo-scribe/fontkit) | MIT |
 
 ## Open PDF Desktop
 
@@ -28,8 +30,13 @@ own license; copies of the license texts ship inside the installers (in each pac
 | --- | --- |
 | [Tauri](https://tauri.app) and its plugins | MIT or Apache-2.0 |
 | [pdf.js (pdfjs-dist)](https://mozilla.github.io/pdf.js/) | Apache-2.0 |
+| [Tesseract.js](https://github.com/naptha/tesseract.js) and [tesseract.js-core](https://github.com/naptha/tesseract.js-core) (Tesseract OCR) | Apache-2.0 |
+| [Tesseract trained data](https://github.com/tesseract-ocr/tessdata_best) for Indonesian and English | Apache-2.0 |
+| [wasm-feature-detect](https://github.com/GoogleChromeLabs/wasm-feature-detect) | Apache-2.0 |
 | [Lucide](https://lucide.dev) | ISC |
 | [Vite](https://vite.dev) | MIT |
+| [Liberation Fonts](https://github.com/liberationfonts/liberation-fonts) 2.1.5 (Sans, Serif, Mono) | SIL Open Font License 1.1 |
+| [@cantoo/fontkit](https://github.com/cantoo-scribe/fontkit) | MIT |
 
 The full list of dependencies and their exact versions is in each app's `package-lock.json` and
 `Cargo.lock`.
